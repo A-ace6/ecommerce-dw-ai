@@ -1,0 +1,11 @@
+/.streamlit/secrets.toml
+.env
+.env.*
+.venv/
+.idea/
+__pycache__/
+*.py[cod]
+/data/
+*.pbix
+*.bak
+*.log
